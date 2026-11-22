@@ -5,7 +5,7 @@ Two rule-based AI systems:
 - `prism.py` – System B: PRISM sequential covering rule induction (Cendrowska, 1987).
 - `run_experiment.py` – 10-fold stratified cross-validation, metrics, Wilcoxon test, learning curve, charts.
 
-Data: `data/car.data` (UCI Car Evaluation, Bohanec 1997, CC BY 4.0).
+Data: `data/car.data` (UCI Car Evaluation, Bohanec 1988, CC BY 4.0).
 
 ## Run
     pip install -r requirements.txt
