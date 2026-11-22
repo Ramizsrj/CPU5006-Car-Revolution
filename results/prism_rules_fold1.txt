@@ -1,0 +1,222 @@
+PRISM rules learned on fold 1 training data (221 rules)
+IF safety=high AND buying=low AND lug_boot=big AND persons=more AND maint=high THEN vgood
+IF safety=high AND buying=low AND lug_boot=big AND persons=more AND maint=low THEN vgood
+IF safety=high AND buying=low AND lug_boot=big AND persons=4 AND maint=high THEN vgood
+IF safety=high AND buying=low AND maint=med AND lug_boot=big AND persons=4 THEN vgood
+IF safety=high AND buying=low AND persons=more AND lug_boot=big AND maint=med THEN vgood
+IF safety=high AND buying=med AND maint=med AND lug_boot=big AND persons=more THEN vgood
+IF safety=high AND maint=low AND buying=med AND lug_boot=big AND persons=more THEN vgood
+IF safety=high AND buying=low AND lug_boot=med AND persons=more AND maint=high THEN vgood
+IF safety=high AND buying=low AND maint=low AND persons=4 AND lug_boot=big THEN vgood
+IF safety=high AND buying=med AND maint=med AND lug_boot=big AND persons=4 THEN vgood
+IF safety=high AND lug_boot=med AND buying=low AND persons=more AND maint=low AND doors=3 THEN vgood
+IF safety=high AND lug_boot=med AND buying=low AND doors=4 AND persons=4 AND maint=high THEN vgood
+IF safety=high AND lug_boot=med AND buying=low AND persons=more AND maint=med AND doors=3 THEN vgood
+IF safety=high AND buying=med AND maint=low AND lug_boot=med AND persons=more AND doors=3 THEN vgood
+IF safety=high AND lug_boot=med AND buying=low AND doors=4 AND maint=low AND persons=4 THEN vgood
+IF safety=high AND buying=med AND maint=low AND persons=4 AND lug_boot=big THEN vgood
+IF safety=high AND lug_boot=med AND buying=med AND maint=med AND persons=more AND doors=3 THEN vgood
+IF safety=high AND lug_boot=med AND buying=med AND maint=low AND doors=4 AND persons=4 THEN vgood
+IF safety=high AND lug_boot=med AND buying=low AND doors=5more AND maint=low AND persons=4 THEN vgood
+IF safety=high AND lug_boot=med AND buying=med AND maint=med AND doors=4 AND persons=4 THEN vgood
+IF safety=high AND lug_boot=med AND buying=low AND persons=more AND maint=low AND doors=4 THEN vgood
+IF safety=high AND lug_boot=med AND doors=5more AND buying=med AND maint=low AND persons=4 THEN vgood
+IF safety=high AND lug_boot=med AND maint=med AND buying=low AND doors=4 AND persons=4 THEN vgood
+IF safety=high AND lug_boot=med AND doors=5more AND buying=low AND persons=more AND maint=low THEN vgood
+IF safety=high AND lug_boot=med AND buying=med AND persons=more AND maint=low AND doors=4 THEN vgood
+IF safety=high AND maint=med AND buying=med AND lug_boot=med AND doors=5more AND persons=4 THEN vgood
+IF safety=high AND lug_boot=med AND persons=more AND maint=med AND buying=low AND doors=4 THEN vgood
+IF safety=high AND doors=5more AND lug_boot=med AND buying=low AND maint=high AND persons=4 THEN vgood
+IF safety=high AND buying=med AND persons=more AND maint=med AND lug_boot=med AND doors=4 THEN vgood
+IF doors=5more AND safety=high AND persons=more AND buying=med AND lug_boot=med AND maint=low THEN vgood
+IF doors=5more AND maint=med AND safety=high AND persons=more AND lug_boot=med AND buying=low THEN vgood
+IF buying=med AND doors=5more AND maint=med AND lug_boot=med AND persons=more AND safety=high THEN vgood
+IF maint=low AND buying=med AND safety=med AND lug_boot=big AND persons=4 THEN good
+IF buying=low AND maint=low AND safety=med AND lug_boot=big AND persons=4 THEN good
+IF buying=low AND maint=med AND persons=4 AND safety=med AND lug_boot=big THEN good
+IF maint=low AND buying=med AND persons=more AND safety=med AND lug_boot=big THEN good
+IF buying=low AND maint=low AND persons=more AND safety=med AND lug_boot=big THEN good
+IF buying=low AND maint=med AND persons=more AND safety=med AND lug_boot=big THEN good
+IF maint=low AND buying=med AND safety=high AND lug_boot=small AND persons=4 THEN good
+IF buying=low AND maint=med AND safety=high AND lug_boot=small AND persons=4 THEN good
+IF maint=low AND buying=low AND safety=high AND lug_boot=small AND persons=4 THEN good
+IF maint=low AND buying=med AND persons=more AND safety=med AND doors=3 THEN good
+IF buying=low AND maint=low AND persons=more AND safety=med AND lug_boot=med THEN good
+IF buying=low AND maint=med AND persons=more AND safety=med AND lug_boot=med AND doors=3 THEN good
+IF maint=low AND buying=med AND safety=high AND lug_boot=small AND persons=more AND doors=3 THEN good
+IF buying=low AND maint=med AND persons=more AND safety=high AND lug_boot=small AND doors=3 THEN good
+IF maint=low AND buying=med AND safety=high AND doors=2 AND persons=4 THEN good
+IF buying=low AND maint=low AND safety=high AND lug_boot=small AND persons=more AND doors=3 THEN good
+IF buying=low AND maint=med AND lug_boot=med AND safety=med AND doors=4 AND persons=4 THEN good
+IF maint=low AND buying=med AND persons=more AND safety=med AND lug_boot=med AND doors=4 THEN good
+IF buying=low AND maint=low AND safety=high AND lug_boot=small AND persons=more AND doors=4 THEN good
+IF buying=low AND maint=med AND persons=more AND lug_boot=med AND safety=med AND doors=4 THEN good
+IF maint=low AND buying=med AND safety=high AND lug_boot=small AND persons=more AND doors=4 THEN good
+IF buying=low AND maint=low AND lug_boot=med AND persons=4 AND safety=high AND doors=2 THEN good
+IF buying=low AND maint=med AND persons=more AND safety=high AND lug_boot=small AND doors=4 THEN good
+IF maint=low AND lug_boot=med AND buying=med AND safety=med AND doors=4 AND persons=4 THEN good
+IF buying=low AND lug_boot=med AND maint=med AND doors=5more AND safety=med AND persons=4 THEN good
+IF maint=low AND buying=low AND lug_boot=med AND persons=4 AND safety=med AND doors=4 THEN good
+IF maint=low AND safety=high AND buying=med AND persons=more AND doors=5more AND lug_boot=small THEN good
+IF buying=low AND safety=high AND maint=med AND persons=more AND lug_boot=small AND doors=5more THEN good
+IF maint=low AND lug_boot=med AND buying=med AND persons=more AND safety=med AND doors=5more THEN good
+IF buying=low AND maint=low AND safety=high AND persons=more AND lug_boot=small AND doors=5more THEN good
+IF buying=low AND lug_boot=med AND maint=med AND persons=more AND safety=med AND doors=5more THEN good
+IF maint=low AND lug_boot=med AND safety=high AND doors=3 AND persons=4 AND buying=low THEN good
+IF lug_boot=med AND maint=low AND safety=high AND doors=2 AND persons=more AND buying=low THEN good
+IF lug_boot=med AND maint=low AND buying=med AND safety=high AND doors=2 AND persons=more THEN good
+IF buying=low AND lug_boot=med AND maint=med AND safety=high AND doors=2 AND persons=more THEN good
+IF persons=4 AND lug_boot=med AND buying=low AND maint=med AND safety=high AND doors=3 THEN good
+IF maint=low AND persons=4 AND lug_boot=med AND buying=med AND doors=3 AND safety=high THEN good
+IF maint=low AND buying=low AND safety=med AND doors=5more AND persons=4 AND lug_boot=med THEN good
+IF persons=4 AND safety=high AND buying=high AND maint=med THEN acc
+IF persons=4 AND safety=high AND buying=high AND maint=high THEN acc
+IF safety=med AND persons=4 AND buying=med AND maint=med THEN acc
+IF persons=more AND safety=high AND buying=high AND maint=high AND lug_boot=big THEN acc
+IF persons=more AND safety=high AND buying=high AND maint=low AND lug_boot=big THEN acc
+IF safety=med AND persons=more AND lug_boot=big AND maint=med AND buying=med THEN acc
+IF safety=med AND persons=4 AND buying=low AND maint=high THEN acc
+IF safety=high AND persons=4 AND buying=med AND maint=vhigh THEN acc
+IF persons=more AND safety=high AND buying=high AND maint=med AND lug_boot=big THEN acc
+IF persons=more AND safety=med AND lug_boot=big AND maint=high AND buying=high THEN acc
+IF persons=more AND safety=high AND buying=high AND maint=high AND lug_boot=med THEN acc
+IF persons=more AND safety=med AND buying=low AND maint=high AND lug_boot=big THEN acc
+IF persons=more AND safety=high AND buying=med AND maint=high THEN acc
+IF safety=med AND persons=more AND maint=med AND buying=med AND lug_boot=med THEN acc
+IF safety=med AND persons=more AND buying=low AND maint=high AND lug_boot=med THEN acc
+IF safety=med AND persons=4 AND lug_boot=big AND buying=high AND maint=low THEN acc
+IF safety=high AND persons=4 AND buying=med AND maint=high THEN acc
+IF safety=med AND persons=more AND maint=med AND lug_boot=big AND buying=high THEN acc
+IF safety=med AND persons=4 AND buying=med AND lug_boot=big AND maint=high THEN acc
+IF persons=more AND safety=high AND buying=high AND maint=low AND lug_boot=med THEN acc
+IF safety=med AND persons=more AND lug_boot=big AND buying=med AND maint=high THEN acc
+IF safety=med AND persons=4 AND buying=low AND lug_boot=small AND maint=low THEN acc
+IF persons=more AND safety=high AND maint=med AND buying=vhigh AND lug_boot=big THEN acc
+IF safety=med AND persons=more AND buying=low AND maint=high AND doors=3 THEN acc
+IF safety=med AND persons=more AND maint=med AND buying=med AND doors=3 THEN acc
+IF safety=med AND persons=more AND lug_boot=med AND doors=5more AND buying=high AND maint=high THEN acc
+IF safety=high AND persons=4 AND maint=med AND buying=vhigh THEN acc
+IF safety=med AND persons=4 AND maint=med AND lug_boot=big AND buying=vhigh THEN acc
+IF persons=more AND safety=high AND buying=high AND maint=med AND lug_boot=med THEN acc
+IF safety=med AND persons=more AND lug_boot=med AND buying=med AND maint=high AND doors=3 THEN acc
+IF safety=med AND persons=more AND buying=low AND maint=high AND doors=4 THEN acc
+IF safety=med AND persons=more AND maint=med AND buying=med AND doors=4 THEN acc
+IF safety=med AND persons=more AND maint=low AND buying=high AND lug_boot=big THEN acc
+IF safety=med AND persons=4 AND buying=med AND lug_boot=med AND doors=5more THEN acc
+IF persons=more AND safety=high AND lug_boot=small AND doors=3 AND buying=high AND maint=high THEN acc
+IF safety=med AND persons=4 AND buying=low AND lug_boot=small AND maint=med THEN acc
+IF persons=more AND safety=high AND lug_boot=small AND doors=3 AND maint=med AND buying=high THEN acc
+IF persons=more AND safety=high AND lug_boot=small AND doors=5more AND buying=high AND maint=high THEN acc
+IF persons=more AND safety=high AND maint=vhigh AND buying=med THEN acc
+IF safety=med AND persons=more AND lug_boot=med AND maint=med AND buying=high AND doors=3 THEN acc
+IF safety=med AND persons=more AND buying=low AND doors=5more AND maint=high THEN acc
+IF safety=med AND persons=more AND lug_boot=med AND doors=5more AND buying=high AND maint=low THEN acc
+IF safety=med AND persons=4 AND lug_boot=big AND buying=high AND maint=high THEN acc
+IF safety=med AND persons=more AND lug_boot=med AND doors=4 AND buying=high AND maint=high THEN acc
+IF safety=med AND persons=more AND buying=low AND maint=vhigh AND lug_boot=big THEN acc
+IF persons=4 AND safety=high AND buying=high AND maint=low THEN acc
+IF safety=med AND persons=4 AND buying=med AND maint=low AND lug_boot=small THEN acc
+IF persons=more AND safety=med AND maint=med AND lug_boot=big AND buying=vhigh THEN acc
+IF persons=more AND safety=high AND lug_boot=small AND doors=3 AND buying=vhigh AND maint=low THEN acc
+IF persons=more AND safety=high AND lug_boot=small AND doors=5more AND maint=med AND buying=high THEN acc
+IF safety=med AND persons=more AND lug_boot=med AND buying=med AND maint=vhigh AND doors=3 THEN acc
+IF safety=med AND persons=4 AND lug_boot=med AND doors=5more AND maint=high THEN acc
+IF persons=more AND safety=high AND lug_boot=small AND doors=4 AND buying=high AND maint=high THEN acc
+IF safety=med AND persons=more AND lug_boot=med AND maint=med AND buying=vhigh AND doors=3 THEN acc
+IF safety=med AND persons=4 AND lug_boot=med AND doors=4 AND buying=high AND maint=high THEN acc
+IF persons=more AND safety=high AND buying=vhigh AND maint=low AND lug_boot=med THEN acc
+IF safety=med AND persons=more AND lug_boot=med AND doors=5more AND buying=med AND maint=high THEN acc
+IF safety=med AND persons=4 AND lug_boot=big AND maint=vhigh AND buying=low THEN acc
+IF persons=more AND safety=med AND maint=low AND buying=vhigh AND lug_boot=big THEN acc
+IF safety=high AND persons=4 AND lug_boot=small AND buying=med AND maint=med THEN acc
+IF persons=more AND safety=high AND lug_boot=small AND doors=5more AND maint=med AND buying=med THEN acc
+IF safety=med AND persons=4 AND lug_boot=med AND doors=5more AND buying=high AND maint=low THEN acc
+IF persons=more AND safety=high AND lug_boot=small AND doors=3 AND maint=med AND buying=med THEN acc
+IF safety=med AND persons=more AND lug_boot=med AND doors=4 AND buying=high AND maint=low THEN acc
+IF safety=med AND persons=4 AND lug_boot=med AND doors=4 AND buying=high AND maint=low THEN acc
+IF safety=high AND persons=4 AND buying=low AND maint=vhigh THEN acc
+IF persons=more AND safety=high AND lug_boot=small AND doors=4 AND buying=low AND maint=high THEN acc
+IF safety=med AND persons=more AND lug_boot=med AND doors=4 AND buying=med AND maint=high THEN acc
+IF safety=med AND persons=4 AND lug_boot=med AND buying=low AND doors=2 AND maint=low THEN acc
+IF persons=more AND safety=high AND lug_boot=small AND doors=5more AND buying=low AND maint=high THEN acc
+IF safety=med AND persons=more AND buying=low AND lug_boot=small AND maint=low THEN acc
+IF safety=med AND persons=4 AND lug_boot=med AND maint=med AND doors=4 AND buying=high THEN acc
+IF persons=more AND safety=high AND lug_boot=small AND doors=3 AND buying=low AND maint=high THEN acc
+IF safety=med AND persons=4 AND buying=med AND maint=vhigh AND lug_boot=big THEN acc
+IF persons=more AND safety=high AND buying=vhigh AND maint=low AND lug_boot=big THEN acc
+IF persons=more AND safety=med AND lug_boot=med AND maint=med AND buying=high AND doors=4 THEN acc
+IF persons=more AND safety=med AND lug_boot=med AND doors=5more AND maint=med AND buying=high THEN acc
+IF persons=more AND safety=high AND maint=vhigh AND buying=low AND lug_boot=med THEN acc
+IF safety=med AND lug_boot=med AND persons=more AND doors=5more AND buying=vhigh AND maint=low THEN acc
+IF safety=med AND lug_boot=med AND persons=4 AND doors=5more AND buying=vhigh AND maint=low THEN acc
+IF safety=med AND persons=more AND lug_boot=med AND buying=low AND maint=vhigh AND doors=3 THEN acc
+IF safety=med AND persons=4 AND maint=med AND lug_boot=med AND doors=5more AND buying=high THEN acc
+IF safety=med AND persons=more AND lug_boot=med AND doors=4 AND buying=vhigh AND maint=low THEN acc
+IF safety=med AND persons=more AND buying=med AND maint=med AND doors=5more THEN acc
+IF safety=med AND persons=4 AND lug_boot=med AND buying=med AND doors=4 AND maint=high THEN acc
+IF safety=med AND persons=more AND lug_boot=med AND buying=med AND maint=vhigh AND doors=4 THEN acc
+IF safety=high AND persons=4 AND maint=low AND buying=vhigh THEN acc
+IF safety=med AND persons=4 AND maint=med AND lug_boot=big AND buying=high THEN acc
+IF persons=more AND safety=high AND lug_boot=small AND doors=4 AND maint=low AND buying=high THEN acc
+IF persons=more AND safety=med AND lug_boot=med AND maint=med AND buying=vhigh AND doors=4 THEN acc
+IF persons=more AND safety=high AND lug_boot=small AND doors=5more AND buying=vhigh AND maint=low THEN acc
+IF persons=more AND safety=med AND buying=low AND maint=med AND lug_boot=small AND doors=3 THEN acc
+IF persons=more AND safety=high AND maint=med AND buying=vhigh AND lug_boot=med THEN acc
+IF safety=med AND lug_boot=med AND persons=4 AND buying=low AND doors=3 AND maint=low THEN acc
+IF safety=med AND lug_boot=med AND persons=4 AND buying=low AND maint=med AND doors=2 THEN acc
+IF safety=med AND persons=more AND lug_boot=med AND doors=5more AND maint=vhigh AND buying=low THEN acc
+IF safety=med AND persons=more AND buying=med AND maint=vhigh AND lug_boot=big THEN acc
+IF safety=med AND lug_boot=med AND persons=4 AND doors=4 AND buying=vhigh AND maint=low THEN acc
+IF persons=more AND safety=high AND lug_boot=small AND doors=3 AND buying=high AND maint=low THEN acc
+IF safety=med AND lug_boot=med AND persons=more AND doors=3 AND buying=high AND maint=high THEN acc
+IF safety=med AND lug_boot=med AND persons=4 AND buying=med AND maint=low AND doors=2 THEN acc
+IF persons=more AND safety=high AND lug_boot=small AND doors=4 AND buying=med AND maint=med THEN acc
+IF safety=med AND persons=more AND lug_boot=med AND maint=low AND doors=3 AND buying=high THEN acc
+IF safety=med AND persons=4 AND lug_boot=med AND buying=low AND maint=vhigh AND doors=4 THEN acc
+IF persons=more AND safety=high AND lug_boot=small AND doors=5more AND buying=high AND maint=low THEN acc
+IF safety=med AND persons=more AND buying=low AND maint=med AND lug_boot=small AND doors=4 THEN acc
+IF safety=med AND persons=4 AND lug_boot=med AND maint=med AND buying=vhigh AND doors=4 THEN acc
+IF persons=more AND safety=high AND maint=vhigh AND buying=low AND doors=4 THEN acc
+IF safety=med AND persons=more AND lug_boot=med AND buying=med AND maint=vhigh AND doors=5more THEN acc
+IF safety=med AND maint=low AND buying=vhigh AND lug_boot=big AND persons=4 THEN acc
+IF persons=more AND safety=med AND lug_boot=med AND maint=med AND buying=vhigh AND doors=5more THEN acc
+IF persons=more AND safety=high AND lug_boot=small AND doors=3 AND buying=vhigh AND maint=med THEN acc
+IF buying=low AND maint=vhigh AND persons=more AND safety=high AND doors=3 THEN acc
+IF buying=low AND persons=4 AND maint=high AND lug_boot=small AND safety=high THEN acc
+IF persons=more AND safety=med AND buying=low AND maint=med AND lug_boot=small AND doors=5more THEN acc
+IF persons=more AND safety=med AND maint=low AND buying=med AND lug_boot=small AND doors=4 THEN acc
+IF lug_boot=med AND safety=med AND buying=low AND persons=4 AND doors=3 AND maint=med THEN acc
+IF persons=more AND safety=high AND lug_boot=small AND doors=5more AND maint=med AND buying=vhigh THEN acc
+IF lug_boot=med AND safety=med AND persons=more AND buying=low AND maint=vhigh AND doors=4 THEN acc
+IF lug_boot=med AND buying=med AND maint=med AND doors=2 AND safety=high AND persons=4 THEN acc
+IF lug_boot=med AND safety=med AND persons=4 AND doors=5more AND buying=vhigh AND maint=med THEN acc
+IF persons=more AND maint=low AND buying=vhigh AND safety=high AND doors=4 THEN acc
+IF lug_boot=med AND safety=med AND persons=more AND maint=low AND buying=vhigh AND doors=3 THEN acc
+IF buying=med AND lug_boot=med AND safety=med AND persons=4 AND maint=vhigh AND doors=4 THEN acc
+IF persons=more AND doors=2 AND lug_boot=med AND maint=med AND buying=med AND safety=high THEN acc
+IF buying=low AND maint=vhigh AND safety=high AND persons=more AND doors=5more THEN acc
+IF buying=low AND maint=vhigh AND safety=high AND persons=more AND lug_boot=big THEN acc
+IF lug_boot=med AND buying=low AND safety=med AND doors=2 AND maint=med AND persons=more THEN acc
+IF buying=med AND safety=med AND persons=more AND maint=low AND lug_boot=small AND doors=5more THEN acc
+IF lug_boot=med AND persons=4 AND safety=high AND doors=3 AND buying=med AND maint=med THEN acc
+IF lug_boot=med AND buying=low AND persons=4 AND maint=high AND doors=3 AND safety=high THEN acc
+IF safety=med AND lug_boot=med AND buying=med AND persons=more AND doors=2 AND maint=low THEN acc
+IF doors=5more AND maint=vhigh AND buying=low AND persons=4 AND lug_boot=med AND safety=med THEN acc
+IF safety=low THEN unacc
+IF persons=2 THEN unacc
+IF buying=vhigh AND maint=high THEN unacc
+IF maint=vhigh AND buying=vhigh THEN unacc
+IF maint=vhigh AND buying=high THEN unacc
+IF lug_boot=small AND safety=med AND buying=high THEN unacc
+IF lug_boot=small AND doors=2 AND persons=more THEN unacc
+IF buying=vhigh AND lug_boot=small AND safety=med THEN unacc
+IF maint=vhigh AND lug_boot=small AND safety=med THEN unacc
+IF doors=2 AND lug_boot=med AND safety=med AND buying=high THEN unacc
+IF safety=med AND doors=2 AND maint=vhigh AND lug_boot=med THEN unacc
+IF buying=vhigh AND doors=2 AND lug_boot=med AND safety=med THEN unacc
+IF maint=high AND buying=med AND lug_boot=small AND safety=med THEN unacc
+IF doors=3 AND lug_boot=med AND persons=4 AND safety=med AND buying=high THEN unacc
+IF doors=3 AND buying=vhigh AND persons=4 AND lug_boot=med AND safety=med THEN unacc
+IF maint=high AND buying=med AND lug_boot=med AND doors=2 AND safety=med THEN unacc
+IF doors=3 AND maint=vhigh AND lug_boot=med AND persons=4 AND safety=med THEN unacc
+IF maint=high AND doors=3 AND buying=med AND persons=4 AND lug_boot=med THEN unacc
