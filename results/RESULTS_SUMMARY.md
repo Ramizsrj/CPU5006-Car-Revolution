@@ -1,6 +1,6 @@
 # Results summary v2 (FINAL, repeatable) – 10-fold stratified CV, seed 42, 1,728 cars
 
-PRISM ties are now broken by sorted value order (code/prism.py), so every run gives identical numbers (checked under PYTHONHASHSEED=1 and 999). The v1 (unsorted) results are kept in results_v1_unsorted/ and the 30-run spread of v1 is in results/tiebreak_sensitivity.csv.
+PRISM ties are now broken by sorted value order (code/prism.py), so every run gives identical numbers (checked under PYTHONHASHSEED=1 and 999). The original unsorted version is kept in code/extra/prism_v1.py, and its 30-run spread is in results/tiebreak_sensitivity.csv.
 
 | Metric (mean ± sd over 10 folds) | A Expert rules | B PRISM |
 |---|---|---|
