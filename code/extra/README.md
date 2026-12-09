@@ -1,0 +1,1 @@
+This folder holds the original PRISM (prism_v1.py, unsorted tie-break) and tiebreak_sensitivity.py, which re-runs it 30 times to check how much the results move; they support one paragraph of the paper and are not needed for the main results.
